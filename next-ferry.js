@@ -20,6 +20,8 @@ function toMinutes(t) {
 function format(total) {
   var h = Math.floor(total / 60);
   var m = total % 60;
+  h=h<10?'0'+h:h;
+  m=m<10?'0'+m:m;
   return h + ':' + m;
 }
 
